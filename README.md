@@ -1,6 +1,6 @@
 # Luv Suneja
 
-Passionate about geometric AI, and about learning how structure and symmetry can help models understand the world.
+I follow the geometry hidden in things: how symmetry holds, how shape speaks, and how a model might learn to see the world the way nature built it.
 
 - Reading notes: [gdl-papers](https://github.com/mettafore/gdl-papers)
 - Writing: [Substack](https://luvsuneja.substack.com)
