@@ -1,6 +1,6 @@
 # Luv Suneja
 
-I follow the geometry hidden in things: how symmetry holds, how shape speaks, and how a model might learn to see the world the way nature built it.
+I like geometry. The kind hiding in molecules and folded proteins, and I am trying to teach models to respect it.
 
 - Reading notes: [gdl-papers](https://github.com/mettafore/gdl-papers)
 - Writing: [Substack](https://luvsuneja.substack.com)
