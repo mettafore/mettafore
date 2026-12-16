@@ -1,8 +1,6 @@
 # Luv Suneja
 
-Mornings I sit. Then I open the repo and ask what shape the problem really has.
-
-Most of my work, geometric AI included, is learning to notice structure before trying to fix anything: in molecules, in models, in my own mind.
+I follow the geometry hidden in things: how symmetry holds, how shape speaks, and how a model might learn to see the world the way nature built it.
 
 - Reading notes: [gdl-papers](https://github.com/mettafore/gdl-papers)
 - Writing: [Substack](https://luvsuneja.substack.com)
