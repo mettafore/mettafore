@@ -1,8 +1,6 @@
 # Luv Suneja
 
-Geometric AI for 3D molecules.
-
-After ~7 years building production ML systems, I now explore equivariant models and questions around how much trust model predictions deserve.
+Passionate about geometric AI, and about learning how structure and symmetry can help models understand the world.
 
 - Reading notes: [gdl-papers](https://github.com/mettafore/gdl-papers)
 - Writing: [Substack](https://luvsuneja.substack.com)
